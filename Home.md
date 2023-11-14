@@ -46,3 +46,9 @@ Install dependencies for venv.
 source $HOME/.config/mlonmcu/environments/default/.venv/bin/activate
 python -m pip install tensorflow deap tqdm
 ```
+
+Next generate the `requirements_addition.txt` by running (from inside the venv)
+
+```
+mlonmcu setup -g
+```
