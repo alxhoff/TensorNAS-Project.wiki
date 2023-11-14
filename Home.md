@@ -30,9 +30,9 @@ Install python package
 python3 -m pip install mlonmcu
 ```
 
-## Setting up MLonMCU venc
+## Setting up MLonMCU venv
 
-Run
+From the `mlonmcu` repo run
 
 ```
 mlonmcu init
@@ -44,7 +44,8 @@ Install dependencies for venv.
 
 ```
 source $HOME/.config/mlonmcu/environments/default/.venv/bin/activate
-python -m pip install tensorflow deap tqdm
+python -m pip install -r ipynb/requirements.txt
+python -m pip install deap tqdm
 ```
 
 Next generate the `requirements_addition.txt` by running (from the folder `$HOME/.config/mlonmcu/environments`)
