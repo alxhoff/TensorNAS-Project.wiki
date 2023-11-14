@@ -48,8 +48,12 @@ python -m pip install -r ipynb/requirements.txt
 python -m pip install deap tqdm
 ```
 
-Next generate the `requirements_addition.txt` by running (from the folder `$HOME/.config/mlonmcu/environments`)
+Next generate the `requirements_addition.txt` by running 
+```
+mlonmcu setup -g
+```
+then install additional pip requirements for the venv, run
 
 ```
-mlonmcu setup
+python -m pip install -r $MLONMCU_HOME/requirements_addition.txt
 ```
