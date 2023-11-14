@@ -30,3 +30,12 @@ Install python package
 python3 -m pip install mlonmcu
 ```
 
+## Setting up MLonMCU venc
+
+Run
+
+```
+mlonmcu init
+```
+
+Making sure to select that a venv should be created automatically. This will create one in `$HOME/.config/mlonmcu/environments/default/.venv`.
