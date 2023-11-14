@@ -1,1 +1,32 @@
-Welcome to the TensorNAS-Project wiki!
+# Setup
+
+## Dependencies
+
+```
+sudo pacman -S python-pip python-virtualenv
+
+sudo pacman -S boost graphviz doxygen ncurses zlib texinfo unzip dtc tree gcc
+
+sudo pacman -S ninja
+```
+
+Clone [mlonmcu](https://github.com/tum-ei-eda/mlonmcu.git).
+
+```
+git clone https://github.com/tum-ei-eda/mlonmcu.git
+```
+
+Install requirements
+
+```
+cd mlonmcu
+python3 -m pip install -r requirements.txt
+python3 -m pip install tflite 
+```
+
+Install python package 
+
+```
+python3 -m pip install mlonmcu
+```
+
