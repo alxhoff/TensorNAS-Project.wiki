@@ -39,3 +39,10 @@ mlonmcu init
 ```
 
 Making sure to select that a venv should be created automatically. This will create one in `$HOME/.config/mlonmcu/environments/default/.venv`.
+
+Install dependencies for venv.
+
+```
+source $HOME/.config/mlonmcu/environments/default/.venv/bin/activate
+python -m pip install tensorflow deap tqdm
+```
