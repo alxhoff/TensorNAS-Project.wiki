@@ -24,33 +24,23 @@ python3 -m pip install -r requirements.txt
 python3 -m pip install tflite 
 ```
 
-Install python package 
-
-```
-python3 -m pip install mlonmcu
-```
-
 ## Setting up MLonMCU venv
 
 From the `mlonmcu` repo run
 
 ```
-mlonmcu init
+python -m mlonmcu.cli.main init
 ```
 
-Making sure to select that a venv should be created automatically. This will create one in `$HOME/.config/mlonmcu/environments/default/.venv`.
-
-Install dependencies for venv.
-
+Setup mlonmcu
 ```
-source $HOME/.config/mlonmcu/environments/default/.venv/bin/activate
-python -m pip install -r ipynb/requirements.txt
-python -m pip install deap tqdm
+python -m mlonmcu.cli.main setup
 ```
 
 Next generate the `requirements_addition.txt` by running 
+
 ```
-mlonmcu setup -g
+python -m mlonmcu.cli.main setup -g
 ```
 then install additional pip requirements for the venv, run
 
