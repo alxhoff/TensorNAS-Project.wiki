@@ -58,5 +58,5 @@ python -m pip install -r $MLONMCU_HOME/requirements_addition.txt
 If ETISS complains about LLVM of TCC compilers, edit `$MLONMCU_HOME/deps/src/etiss/JITImpl/CMakeLists.txt` and comment the two out before running 
 
 ```
-python -m mlonmcu.cli.main setup --rebuild
+python -m mlonmcu.cli.main setup
 ```
