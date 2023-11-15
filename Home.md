@@ -10,6 +10,11 @@ sudo pacman -S boost graphviz doxygen ncurses zlib texinfo unzip dtc tree gcc
 sudo pacman -S ninja
 ```
 
+```
+yay llvm11-minimal
+yay llvm11-libs-minimal
+```
+
 Clone [mlonmcu](https://github.com/tum-ei-eda/mlonmcu.git).
 
 ```
