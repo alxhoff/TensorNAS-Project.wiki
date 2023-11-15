@@ -9,7 +9,7 @@ sudo pacman -S boost graphviz doxygen ncurses zlib texinfo unzip dtc tree gcc
 
 sudo pacman -S ninja
 ```
-
+Pending testing
 ```
 yay llvm11-minimal
 yay llvm11-libs-minimal
