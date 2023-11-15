@@ -55,8 +55,14 @@ python -m pip install -r $MLONMCU_HOME/requirements_addition.txt
 
 ## Notes
 
-If ETISS complains about LLVM of TCC compilers, edit `$MLONMCU_HOME/deps/src/etiss/JITImpl/CMakeLists.txt` and comment the two out before running 
+### Compilers
+If ETISS complains about LLVM of TCC compilers, edit `$MLONMCU_HOME/deps/src/etiss/JITImpl/CMakeLists.txt` and comment the two out before running. Then in `$MLONMCU_HOME/environment.yml` add `etiss.jit: GCC` to the `vars` section at the end of the file.
 
 ```
 python -m mlonmcu.cli.main setup
 ```
+
+### libmuriscvnn/spike/visualize
+
+Edit `$MLONMCU_HOME/environment.yml` and set `muriscvnn` to `false`
+
